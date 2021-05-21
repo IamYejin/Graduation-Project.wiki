@@ -1,4 +1,4 @@
-#### Set up Remote PC
+### Set up Remote PC
 > Setting up and updating ubuntu(VMware)   
 
 `$ sudo apt-get update`    
@@ -97,7 +97,7 @@
 
 `$ nano ~/.bashrc`    
 
-###### Add at final lines
+Add at final lines
 
 ###### (1) export OPENCR_PORT=/dev/ttyACM0         
 
@@ -119,4 +119,4 @@
 
 <img width="450px" height="300px" alt="opencr" src="https://user-images.githubusercontent.com/63957500/119084796-5febea80-ba3d-11eb-9c9b-0b60137e1c7f.png"></img>    
 
-###### When firmware upload is completed, [jump_to_fw] text string will be printed on the terminal.
+When firmware upload is completed, [jump_to_fw] text string will be printed on the terminal.
