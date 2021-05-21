@@ -1,4 +1,4 @@
-#### Set up PC
+#### Set up Remote PC
 > Setting up and updating ubuntu(VMware)   
 
 `$ sudo apt-get update`    
@@ -45,4 +45,78 @@
 
 > Source the bashrc(with changed IP settings)                        
 
-`$ source ~/.bashrc`        
+`$ source ~/.bashrc`     
+
+<br><br>
+
+#### Set up SBC
+
+> Connect to Wi-Fi           
+
+`$ sudo raspi-config`
+
+###### (1) select Advanced Options -> Expand Filesystem
+
+###### (2) Select Network Options -> Wi-Fi(Enter SSID and Password) -> Finish
+
+<br>
+
+> Synchronize the computer's date
+
+`$ sudo apt-get install ntpdate`        
+`$ sudo ntpdate ntp.ubuntu.com`        
+
+<br>
+
+> Network Configuration      
+
+<img src="https://emanual.robotis.com/assets/images/platform/turtlebot3/software/network_configuration.png" width="450px" height="220px" title="turtlebot2"></img>
+
+`$ hostname -I`      
+
+<img width="225px" height="80px" alt="ifconfig" src="https://user-images.githubusercontent.com/63957500/119082161-780d3b00-ba38-11eb-86b5-f622f0274459.PNG"> <img width="225px" height="80px" alt="ifconfig(2)" src="https://user-images.githubusercontent.com/63957500/119082411-ff5aae80-ba38-11eb-8fa6-3110f0067e3b.PNG"></img>            
+                  
+<br>
+
+> Update the ROS IP settings           
+
+`$ nano ~/.bashrc`     
+ 
+
+
+<br>
+
+> Source the bashrc(with changed IP settings)                        
+
+`$ source ~/.bashrc`     
+    
+<br><br> 
+
+#### Update OpenCR Firmware
+> Firmware upload   
+
+`$ nano ~/.bashrc`    
+
+###### Add at final lines
+
+###### (1) export OPENCR_PORT=/dev/ttyACM0         
+
+###### (2) export OPENCR_MODEL=waffle           
+
+`$ source ~/.bashrc`    
+
+`$ sudo dpkg --add-architecture armhf`    
+
+`$ sudo apt-get update`    
+
+`$ sudo apt-get install libc6:armhf`    
+
+`$ cd`    
+
+`$ rm -rf ./opencr_update.tar.bz2 `  
+
+`$ wget https://github.com/ROBOTIS-GIT/OpenCR-Binaries/raw/master/turtlebot3/ROS1/latest/opencr_update.tar.bz2 && tar -xvf opencr_update.tar.bz2 && cd ./opencr_update && ./update.sh $OPENCR_PORT $OPENCR_MODEL.opencr && cd .. `  
+
+<img width="450px" height="300px" alt="opencr" src="https://user-images.githubusercontent.com/63957500/119084796-5febea80-ba3d-11eb-9c9b-0b60137e1c7f.png"></img>    
+
+###### When firmware upload is completed, [jump_to_fw] text string will be printed on the terminal.
