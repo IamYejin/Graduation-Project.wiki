@@ -6,17 +6,21 @@ Therefore, we have implemented a bit of autonomous driving technology using Turt
 
 <img src="https://emanual.robotis.com/assets/images/platform/turtlebot3/hardware_setup/turtlebot3_models.png" width="450px" height="220px" title="turtlebot2"></img>
 
-#### Set up
+#### Set up PC
 > Setting up and updating ubuntu(VMware)   
 
 `$ sudo apt-get update`    
-`$ sudo apt-get upgrade`   
+`$ sudo apt-get upgrade`          
+
+<br>
 
 > Install ROS(ver. Kinetic)
 
 `$ wget https://raw.githubusercontent.com/ROBOTIS-GIT/robotis_tools/master/install_ros_kinetic.sh`    
 `$ chmod 755 ./install_ros_kinetic.sh`   
-`$ bash ./install_ros_kinetic.sh` 
+`$ bash ./install_ros_kinetic.sh`             
+
+<br>
 
 > Install ROS package
 
@@ -25,22 +29,28 @@ Therefore, we have implemented a bit of autonomous driving technology using Turt
 `catkin_ws/src$ git clone https://github.com/ROBOTIS-GIT/turtlebot3.git`    
 `catkin_ws/src$ git clone https://github.com/ROBOTIS-GIT/turtlebot3_msgs.git`   
 `catkin_ws/src$ git clone https://github.com/ROBOTIS-GIT/turtlebot3_simulations.git`     
-`catkin_ws/src$ cd ~/catkin_ws && catkin_make`         
+`catkin_ws/src$ cd ~/catkin_ws && catkin_make`                 
+                  
+<br>
 
-> Install ROS Bridge   
+> Network Configuration      
 
-`$ sudo apt-get install ros-kinetic-rosbridge-suite`      
+<img src="https://emanual.robotis.com/assets/images/platform/turtlebot3/software/network_configuration.png" width="450px" height="220px" title="turtlebot2"></img>
 
-#### Implementation
+`$ hostname -I`      
 
-> Create own package  
+<img width="225px" height="80px" alt="ifconfig" src="https://user-images.githubusercontent.com/63957500/119082161-780d3b00-ba38-11eb-86b5-f622f0274459.PNG"> <img width="225px" height="80px" alt="ifconfig(2)" src="https://user-images.githubusercontent.com/63957500/119082411-ff5aae80-ba38-11eb-8fa6-3110f0067e3b.PNG"></img>            
+                  
+<br>
 
-`$ cd ~/catkin_ws/src`   
-`cd ~/catkin_ws/src$ catkin_create_pkg [pkg_name] std_msgs rospy roscpp`      
-※ package folder containing package.xml and CmakeLists.txt is created.   
+> Update the ROS IP settings           
 
-> Build package  
+`$ nano ~/.bashrc`     
+ 
+<img width="450px" height="220px" alt="ifconfig" src="https://user-images.githubusercontent.com/63957500/119082606-60828200-ba39-11eb-96af-e47b61de701b.png"></img>
 
-`cd ~/catkin_ws/`  
-`$ catkin_make`  
-   
+<br>
+
+> Source the bashrc(with changed IP settings)                        
+
+`$ source ~/.bashrc`        
