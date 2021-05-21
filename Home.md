@@ -1,4 +1,5 @@
-## Developing web interfaces for ROS(turtlebot) [ Dept. of Software, Gachon Univ ]
+## Developing web interfaces for ROS(turtlebot)            
+[ Dept. of Software, Gachon Univ ]
 ***
 ### Project Overview
 Recently, self-driving technology without human contact has been in the spotlight due to COVID-19.      
