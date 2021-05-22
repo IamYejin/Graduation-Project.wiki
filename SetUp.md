@@ -1,4 +1,4 @@
-### Set up Remote PC
+#### Set up Remote PC
 > Setting up and updating ubuntu(VMware)   
 
 `$ sudo apt-get update`    
