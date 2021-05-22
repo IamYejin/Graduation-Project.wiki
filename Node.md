@@ -15,9 +15,9 @@ Create our own package(named [grad_project](https://github.com/IamYejin/Graduati
 
 Modify package.xml and CMakeLists.txt like below link
 
-###### (1) [package.xml](https://github.com/IamYejin/Graduation-Project/blob/main/package.xml)
+(1) [package.xml](https://github.com/IamYejin/Graduation-Project/blob/main/package.xml)
 
-###### (2) [CMakeLists.txt](https://github.com/IamYejin/Graduation-Project/blob/main/CMakeLists.txt)
+(2) [CMakeLists.txt](https://github.com/IamYejin/Graduation-Project/blob/main/CMakeLists.txt)
 
 <br>
 
@@ -31,28 +31,28 @@ Modify package.xml and CMakeLists.txt like below link
 
 > Create Folder
 
-In scripts Folder(button_control.html / video.html)
+In scripts(button_control.html / video.html)
 
-###### (1) [button_control.html]
+(1) [button_control.html]
 
-###### (2) [video.html]
-
-<br>
-
-In src Folder(robot2_listener.py / gotohome.py)
-
-###### (1) [robot2_listener.py]
-
-###### (2) [gotohome.py]
+(2) [video.html]
 
 <br>
 
-In launch Folder(robot2.launch / turtlebot.launch / gotodoor_bringup.launch / gotodoor_navigation.launch)
+In src(robot2_listener.py / gotohome.py)
 
-###### (1) [robot2.launch]
+(1) [robot2_listener.py]
 
-###### (2) [turtlebot.launch]
+(2) [gotohome.py]
 
-###### (3) [gotodoor_bringup.launch]
+<br>
 
-###### (4) [gotodoor_navigation.launch]
+In launch(robot2.launch / turtlebot.launch / gotodoor_bringup.launch / gotodoor_navigation.launch)
+
+(1) [robot2.launch]
+
+(2) [turtlebot.launch]
+
+(3) [gotodoor_bringup.launch]
+
+(4) [gotodoor_navigation.launch]
