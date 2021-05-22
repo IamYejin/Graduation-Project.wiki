@@ -2,7 +2,7 @@
 [ Dept. of Software, Gachon Univ ]
 ***
 ### Project Overview
-Recently, self-driving technology without human contact has been in the spotlight due to COVID-19.      
-Therefore, we have implemented a bit of autonomous driving technology using Turtlebot3(waffle pi).           
+Have you ever been lost in a large space or building for the first time? Or have you ever been somewhere else since you thought you came to the right place? Unexpectedly, many people have experienced this before.
 
-<img src="https://emanual.robotis.com/assets/images/platform/turtlebot3/hardware_setup/turtlebot3_models.png" width="450px" height="220px" title="turtlebot2"></img>         
+Through this experience, we thought it would be nice if the self-driving robot could guide us to the desired location in a large space. In addition, it is likely to be applicable elsewhere(hotel room service, guide robot etc ..) because robots provide services in situations where **untact** is important due to Covid-19.
+
