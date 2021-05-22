@@ -1,4 +1,4 @@
-#### Set up Remote PC
+### Set up Remote PC
 > Setting up and updating ubuntu(VMware)   
 
 `$ sudo apt-get update`    
@@ -49,7 +49,7 @@
 
 <br><br>
 
-#### Set up SBC
+### Set up SBC
 
 > Connect to Wi-Fi           
 
@@ -92,7 +92,7 @@
     
 <br><br> 
 
-#### Update OpenCR Firmware
+### Update OpenCR Firmware
 > Firmware upload   
 
 `$ nano ~/.bashrc`    
