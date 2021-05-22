@@ -55,9 +55,9 @@
 
 `$ sudo raspi-config`
 
-###### (1) select Advanced Options -> Expand Filesystem
+(1) select Advanced Options -> Expand Filesystem
 
-###### (2) Select Network Options -> Wi-Fi(Enter SSID and Password) -> Finish
+(2) Select Network Options -> Wi-Fi(Enter SSID and Password) -> Finish
 
 <br>
 
@@ -99,9 +99,9 @@
 
 Add at final lines
 
-###### (1) export OPENCR_PORT=/dev/ttyACM0         
+(1) export OPENCR_PORT=/dev/ttyACM0         
 
-###### (2) export OPENCR_MODEL=waffle           
+(2) export OPENCR_MODEL=waffle           
 
 `$ source ~/.bashrc`    
 
