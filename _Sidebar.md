@@ -1,7 +1,7 @@
 1. [Home](https://github.com/IamYejin/Graduation-Project/wiki/Home)
 1. [Set Up](https://github.com/IamYejin/Graduation-Project/wiki/SetUp)
 1. [Node](https://github.com/IamYejin/Graduation-Project/wiki/Node)
-1. [Tutorial](https://github.com/IamYejin/Graduation-Project/wiki/Beginning)
-   * [Button Control](https://github.com/IamYejin/Graduation-Project/wiki/Beginning)
+1. [Tutorial](https://github.com/IamYejin/Graduation-Project/wiki/Tutorial)
+   * [Button Control]()
 
 
