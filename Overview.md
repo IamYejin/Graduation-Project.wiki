@@ -13,12 +13,14 @@ When the driver arrives at the building, all he have to do is 1) put the food in
 
 ***
 ## Key features
-<img src="https://www.robotis.com/data/item/901-0119-201/thumb_tb3Wafflepi_500.png" width=30%>
-<img src="http://www.geduino.org/site/wp-content/uploads/2015/04/map-gmapping.png" width=30%>
-<img src="C:\Users\foxta\Desktop/homepage.png" width=30%>
-<br>
-
+<img src="http://shop1.mdsshop.cafe24.com/file_data/mdsshop/2018/04/17/e94bfe587bb82aacd7b7ab9a4772d75a.PNG" width=60%><br>
 
 * Turtlebot waffle pi: enough power to move things, and computing power
+
+<img src="http://www.geduino.org/site/wp-content/uploads/2015/04/map-gmapping.png" width=60%><br>
+
 * Gmapping SLAM : Simultaneous Localization and Mapping - make map for autonomous driving.
+
+<img src="https://user-images.githubusercontent.com/43923181/119258919-ba847280-bc06-11eb-9019-1044a4658860.PNG" width=60%><br>
+
 * Website : provides interface and map that robot made 
