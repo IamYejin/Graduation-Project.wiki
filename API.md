@@ -1,11 +1,11 @@
 # Installation environment 
-### Hardware
+## Hardware
 * Turtlebot(WafflePi)
 ![Component](https://github.com/IamYejin/Graduation-Project/blob/main/wiki_img/Turtlebot%20component.PNG?raw=true)
 
 * Lidar 
 
-### Software
+## Software
 * Ubuntu version
   > 16.04 - https://ubuntu.com/16-04
 
