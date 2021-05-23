@@ -15,6 +15,7 @@ Using a map made of SLAM, robots can use that map to perform tasks such as path 
 1. Run Teleoperation Node <br>
    `$ export TURTLEBOT3_MODEL=waffle_pi` <br>
    `$ roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch`
+   ![Teleoperation Node](https://github.com/IamYejin/Graduation-Project/blob/main/wiki_img/SLAM%20Teleoperation%20Node.PNG?raw=true)
 
 1. Save the Map <br>
    `$ rosrun map_server map_saver -f ~/map`
