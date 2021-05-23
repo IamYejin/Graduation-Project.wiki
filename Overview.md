@@ -4,7 +4,7 @@
 Nowadays, we can easily feel the effects of COVID-19. We have meetings, take classes over the Internet. Disposable masks have now become indispensable items for our everyday life. In addition, demand for delivery service has grown significantly. We focused on this and found a discomfort.
 
 When we use delivery service, delivery driver can easily find out the location and entrance of the building through map. But, the inside structure of building is difficult to know. We tried to solve this using robots.
-<img src="" width=60%>
+<img src="https://user-images.githubusercontent.com/43923181/119260459-d17a9300-bc0d-11eb-8b03-5e77d867137e.jpg" width=60%>
 
 If the robot can remember the map inside building, and autonomously drive itself to the specific location, it will be able to reduce misdelivery and the time for delivery.
 
