@@ -9,7 +9,7 @@
   * Wireless LAN and BLE on board
   * External Ports
 
-* **Lidar **
+* **Lidar**
   * Detection distance : 120mm ~ 3,500mm
   * Angular Range : 360°
   * Angular Resolution : 1°
