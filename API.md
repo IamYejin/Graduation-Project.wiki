@@ -9,7 +9,7 @@
   > version 
 
 * ROS verion
-  > Kinetic
+  > Kinetic - http://wiki.ros.org/kinetic
 
 * Rasberry pi
   > 
