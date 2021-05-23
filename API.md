@@ -5,14 +5,14 @@
 * Lidar 
 
 ### Software
-* Ubuntu 
-  > version 
+* Ubuntu version
+  > 16.04 - https://ubuntu.com/16-04
 
 * ROS verion
   > Kinetic - http://wiki.ros.org/kinetic
 
-* Rasberry pi
-  > 
+* Rasberry pi img
+  >  Raspberry Pi 3B+ ROS1 Kinetic image - https://www.robotis.com/service/download.php?no=1738
 
 # Library
 * SLAM(simultaneous localization and mapping): technique for estimating the robot's current location and mapping it.
