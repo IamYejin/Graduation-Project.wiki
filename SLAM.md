@@ -5,13 +5,16 @@ This is a concept used in robotics, and SLAM algorithms allow vehicles to map un
 Using a map made of SLAM, robots can use that map to perform tasks such as path planning and obstacle avoidance.
 
 ### Execution Step
-1. Run SlAM Node
-`$ roscore`
+1. Run SlAM Node <br>
+   `$ roscore`
 
-`$ export TURTLEBOT3_MODEL=burger`
-`$ roslaunch turtlebot3_slam turtlebot3_slam.launch`
+1. Launch SLAM Node <br>
+   `$ export TURTLEBOT3_MODEL=waffle_pi` <br>
+   `$ roslaunch turtlebot3_slam turtlebot3_slam.launch`
 
-`$ export TURTLEBOT3_MODEL=burger`
-`$ roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch`
+1. Run Teleoperation Node <br>
+   `$ export TURTLEBOT3_MODEL=burger` <br>
+   `$ roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch`
 
-`$ rosrun map_server map_saver -f ~/map`
+1. Save the Map <br>
+   `$ rosrun map_server map_saver -f ~/map`
