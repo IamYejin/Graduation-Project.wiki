@@ -12,7 +12,7 @@ Using a map made of SLAM, robots can use that map to perform tasks such as path 
 1. Launch SLAM Node <br>
    `$ export TURTLEBOT3_MODEL=waffle_pi` <br>
    `$ roslaunch turtlebot3_slam turtlebot3_slam.launch`
-   ![slam node실행화면](https://github.com/IamYejin/Graduation-Project/blob/main/wiki_img/SLAM%20Teleoperation%20Node.PNG?raw=true)
+   ![slam node실행화면](https://)
 
 1. Run Teleoperation Node <br>
    `$ export TURTLEBOT3_MODEL=waffle_pi` <br>
