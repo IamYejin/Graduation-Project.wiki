@@ -3,8 +3,6 @@
 * Turtlebot(WafflePi)
 ![Component](https://github.com/IamYejin/Graduation-Project/blob/main/wiki_img/Turtlebot%20component.PNG?raw=true)
 
-![Specification](https://github.com/IamYejin/Graduation-Project/blob/main/wiki_img/Turtlebot%20specification.PNG?raw=true)
-
 
 * Lidar 
 
