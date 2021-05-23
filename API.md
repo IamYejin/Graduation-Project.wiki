@@ -1,9 +1,9 @@
 # Installation environment 
 ### Hardware
 * Turtlebot(WafflePi)
-![구성](https://www.robotis.com/data/item/explain/1893207946_6dc7aff4_tb3_waffle-pi_ko_ver2018EBB680ED9288EBA6ACEC8AA4ED8AB8smps2CECB6A9ECA084EAB8B0ECB694EAB080.jpg)
+![Component](https://github.com/IamYejin/Graduation-Project/blob/main/wiki_img/Turtlebot%20component.PNG?raw=true)
 
-![사양](https://www.robotis.com/data/item/explain/1893207946_6dc7aff4_tb3_waffle-pi_ko_ver2018EBB680ED9288EBA6ACEC8AA4ED8AB8smps2CECB6A9ECA084EAB8B0ECB694EAB080.jpg)
+![Specification](https://github.com/IamYejin/Graduation-Project/blob/main/wiki_img/Turtlebot%20specification.PNG?raw=true)
 * Lidar 
 
 ### Software
