@@ -1,6 +1,6 @@
 ## Motivation
-<center><img src="https://platum.kr/wp-content/uploads/2021/01/1-8.jpg" width=45% height=1%></center>
-<img src="https://image.newsis.com/2021/02/22/NISI20210222_0000694570_web.jpg?rnd=20210222141447" width=45% height=1%><br>
+<img src="https://platum.kr/wp-content/uploads/2021/01/1-8.jpg" width=45%>
+<img src="https://image.newsis.com/2021/02/22/NISI20210222_0000694570_web.jpg?rnd=20210222141447" width=51%><br>
 Nowadays, we can easily feel the effects of COVID-19. We have meetings, take classes over the Internet. Disposable masks have now become indispensable items for our everyday life. In addition, demand for delivery service has grown significantly. We focused on this and found a discomfort.
 
 When we use delivery service, delivery driver can easily find out the location and entrance of the building through map. But, the inside structure of building is difficult to know. We tried to solve this using robots.
