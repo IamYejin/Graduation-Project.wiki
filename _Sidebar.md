@@ -8,6 +8,8 @@
    * [Navigation](https://github.com/IamYejin/Graduation-Project/wiki/Navigation)
    * [Button Control](https://github.com/IamYejin/Graduation-Project/wiki/Button-Control)
    * [Video Control](https://github.com/IamYejin/Graduation-Project/wiki/Video-Control)
+1. [DEMO](https://github.com/IamYejin/Graduation-Project/wiki/DEMO)
+
 
 
 
