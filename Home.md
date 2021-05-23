@@ -16,7 +16,9 @@
 
 # Members
 * Lee Yejin
-> ye_jin12@naver.com\nhttps://github.com/IamYejin
+> ye_jin12@naver.com
+
+https://github.com/IamYejin
 
 
 
