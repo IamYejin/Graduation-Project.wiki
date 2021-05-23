@@ -4,6 +4,9 @@
 ![Component](https://github.com/IamYejin/Graduation-Project/blob/main/wiki_img/Turtlebot%20component.PNG?raw=true)
 
 * Lidar 
+  * Detection distance : 120mm ~ 3,500mm
+  * Angular Range : 360°
+  * Angular Resolution : 1°
 
 ## Software
 * Ubuntu version
