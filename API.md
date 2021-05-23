@@ -3,7 +3,7 @@
 ### Turtlebot(WafflePi)
 ![Component](https://github.com/IamYejin/Graduation-Project/blob/main/wiki_img/Turtlebot%20component.PNG?raw=true)
 
-* **Raspberry pi3 Model B**
+* **Raspberry Pi3 Model B**
   * CPU : Quad Core 1.2GHz
   * 1GB RAM
   * Wireless LAN and BLE on board
@@ -14,7 +14,7 @@
   * Angular Range : 360°
   * Angular Resolution : 1°
 
-* **Raspberry pi Camera module V3**
+* **Raspberry Pi Camera module V3**
   * Size : 25 × 24 × 9 mm
   * Still Resolution : 8Megapixels
   * Video modes : Max 1080p30
@@ -28,7 +28,7 @@
 * **ROS verion**
   > Kinetic - http://wiki.ros.org/kinetic
 
-* **Rasberry pi img**
+* **Raspberry Pi img**
   >  Raspberry Pi 3B+ ROS1 Kinetic image - https://www.robotis.com/service/download.php?no=1738
 
 
