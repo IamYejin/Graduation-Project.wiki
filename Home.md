@@ -20,6 +20,12 @@
   > https://github.com/IamYejin
 
 
+* Cho Soyeong
+  > soyoung040@naver.com
 
+* Oh Seongwon
+  > osw970325@naver.com
 
+* Mun Sunghoon
+  > foxtail96@naver.com
 
