@@ -1,5 +1,6 @@
 # Developing web interfaces for Turtlebot3           
 [ Dept. of Software, Gachon Univ ]
+
 ![Webpage](https://github.com/IamYejin/Graduation-Project/blob/main/Webpage%20source/assets/img/Webpage%20home.PNG?raw=true)
 
 # Contents
@@ -12,5 +13,12 @@
    * [Navigation](https://github.com/IamYejin/Graduation-Project/wiki/Navigation)
    * [Button Control](https://github.com/IamYejin/Graduation-Project/wiki/Button-Control)
    * [Video Control](https://github.com/IamYejin/Graduation-Project/wiki/Video-Control)
+
+# Members
+* Lee Yejin
+> https://github.com/IamYejin
+> ye_jin12@naver.com
+
+
 
 
