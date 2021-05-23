@@ -7,10 +7,12 @@ Using a map made of SLAM, robots can use that map to perform tasks such as path 
 ### Execution Step
 1. Run SlAM Node <br>
    `$ roscore`
+   ![roscore실행 화면](https://)
 
 1. Launch SLAM Node <br>
    `$ export TURTLEBOT3_MODEL=waffle_pi` <br>
    `$ roslaunch turtlebot3_slam turtlebot3_slam.launch`
+   ![slam node실행화면](https://)
 
 1. Run Teleoperation Node <br>
    `$ export TURTLEBOT3_MODEL=waffle_pi` <br>
