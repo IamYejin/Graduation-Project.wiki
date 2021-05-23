@@ -2,7 +2,7 @@ Nowadays, we can easily feel the effects of COVID-19. We have meetings, take cla
 
 ***
 
-When we use delivery service, delivery driver can easily find out the location and entrance of the building through map. But, the inside structure of building is difficult to know unless the driver lives there. We tried to solve this using robots.
+When we use delivery service, delivery driver can easily find out the location and entrance of the building through map. But, the inside structure of building is difficult to know. We tried to solve this using robots.
 If the robot can remember the map inside building, and autonomously drive itself to the specific location, it will be able to reduce misdelivery and the time for delivery.
 
 ***
