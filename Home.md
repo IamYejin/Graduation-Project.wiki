@@ -21,7 +21,7 @@
   > ye_jin12@naver.com
 
 * Cho Soyeong
-  > soyoung040@naver.com
+  > soyoung04981@gmail.com
 
 * Oh Seongwon
   > osw970325@naver.com
