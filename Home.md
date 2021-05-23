@@ -17,8 +17,6 @@
 # Members
 * Lee Yejin
   > ye_jin12@naver.com
-  > https://github.com/IamYejin
-
 
 * Cho Soyeong
   > soyoung040@naver.com
