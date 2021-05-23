@@ -14,11 +14,13 @@ To do this, we need a storage space in robot like cabinet, autonomous driving te
 When the driver arrives at the building, all he have to do is 1) put the food in the robot, 2) access the website, and 3) click the location on the map to deliver.
 
 ## Key Features
+<p align="center">
 <img src="https://kr.seaicons.com/wp-content/uploads/2015/11/maps-icon.png" width=15%>
 <img src="https://kr.seaicons.com/wp-content/uploads/2015/06/Transport-Steering-Wheel-icon.png" width=15%>
 <img src="https://img-premium.flaticon.com/png/512/2108/2108832.png?token=exp=1621772076~hmac=8e4d0fc599f43869e992fe33d8f2b03b" width=15%>
-
+<br>
 Making map, autonomous driving, setting destination through web
+</p>
 
 ***
 ## For Implementation
