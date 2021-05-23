@@ -4,9 +4,6 @@
 ![Webpage](https://github.com/IamYejin/Graduation-Project/blob/main/Webpage%20source/assets/img/Webpage%20home.PNG?raw=true)
 
 
-
-***
-
 # Contents
 1. [Home](https://github.com/IamYejin/Graduation-Project/wiki/Home)
 1. [Overview](https://github.com/IamYejin/Graduation-Project/wiki/Overview)
@@ -18,8 +15,6 @@
    * [Button Control](https://github.com/IamYejin/Graduation-Project/wiki/Button-Control)
    * [Video Control](https://github.com/IamYejin/Graduation-Project/wiki/Video-Control)
 
-
-***
 
 # Members
 * Lee Yejin
