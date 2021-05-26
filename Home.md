@@ -22,7 +22,7 @@
 
 # Members
 * Lee Yejin
-  > ye_jin12@naver.com
+  > dpwls1220@gachon.ac.kr
 
 * Cho Soyeong
   > soyoung04981@gmail.com
