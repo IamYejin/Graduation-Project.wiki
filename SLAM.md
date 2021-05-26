@@ -5,7 +5,7 @@ This is a concept used in robotics, and SLAM algorithms allow vehicles to map un
 Using a map made of SLAM, robots can use that map to perform tasks such as path planning and obstacle avoidance.
 
 ### Execution Step
-1. Run SlAM Node <br>
+1. Run SLAM Node <br>
    `$ roscore`
    ![roscore실행 화면 넣어야함](https://)
 
