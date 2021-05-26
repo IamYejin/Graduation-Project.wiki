@@ -1,4 +1,3 @@
-### SLAM
 ### Concept
 **SLAM (Simultaneous localization and mapping)** is a technique used in self-driving vehicles/robots to map the surroundings and recognize their location within the map at the same time.
 This is a concept used in robotics, and SLAM algorithms allow vehicles to map unknown environments.
