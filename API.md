@@ -1,5 +1,5 @@
-# Installation environment 
-## Hardware
+## Installation environment 
+## 1. Hardware
 ### Turtlebot(WafflePi)
 ![Component](https://github.com/IamYejin/Graduation-Project/blob/main/wiki_img/Turtlebot%20component.PNG?raw=true)
 
@@ -21,7 +21,7 @@
   * Sensor : Sony IMX219
 
 
-## Software
+## 2. Software
 * **Ubuntu version**
   > 16.04 - https://ubuntu.com/16-04
 
@@ -32,10 +32,8 @@
   >  Raspberry Pi 3B+ ROS1 Kinetic image - https://www.robotis.com/service/download.php?no=1738
 
 
-# Library
+## 3. Library
 * **SLAM(Simultaneous Localization And Mapping):** technique for estimating the robot's current location and mapping it.
 
 * **RVIZ**
 * **Ros Bridge**
-
-
