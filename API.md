@@ -1,7 +1,7 @@
 ## Installation environment 
 ## 1. Hardware
 ### Turtlebot(WafflePi)
-![Component](https://github.com/IamYejin/Graduation-Project/blob/main/wiki_img/Turtlebot%20component.PNG?raw=true)
+<img src="https://github.com/IamYejin/Graduation-Project/blob/main/wiki_img/Turtlebot%20component.PNG?raw=true" width="600px" height="300px"></img>
 
 * **Raspberry Pi3 Model B**
   * CPU : Quad Core 1.2GHz
