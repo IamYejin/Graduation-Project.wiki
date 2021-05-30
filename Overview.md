@@ -17,13 +17,13 @@ When the driver arrives at the building, all he have to do is 1) put the food in
 <p align="center">
 <img src="https://kr.seaicons.com/wp-content/uploads/2015/11/maps-icon.png" width=15%>
 <img src="https://kr.seaicons.com/wp-content/uploads/2015/06/Transport-Steering-Wheel-icon.png" width=15%>
-<img src="https://img-premium.flaticon.com/png/512/2108/2108832.png?token=exp=1621772076~hmac=8e4d0fc599f43869e992fe33d8f2b03b" width=15%>
+<img src="https://img-premium.flaticon.com/png/512/2108/2108832.png?token=exp=1621772076~hmac=8e4d0fc599f43869e992fe33d8f2b03b" width=15%>              
 Making map, autonomous driving, setting destination through web
 </p>
 
 ***
 ## For Implementation
-<img src="http://shop1.mdsshop.cafe24.com/file_data/mdsshop/2018/04/17/e94bfe587bb82aacd7b7ab9a4772d75a.PNG" width=60%><br>
+<img src="http://shop1.mdsshop.cafe24.com/file_data/mdsshop/2018/04/17/e94bfe587bb82aacd7b7ab9a4772d75a.PNG" width=60%>       
 
 * Turtlebot waffle pi: enough power to move things, and computing power
 
