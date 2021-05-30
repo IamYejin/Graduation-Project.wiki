@@ -2,8 +2,7 @@
 [ Dept. of Software, Gachon Univ ] <br>
 **Web address** - http://rosweb.dothome.co.kr
 
-![Webpage](https://github.com/IamYejin/Graduation-Project/blob/main/wiki_img/Webpage%20home.PNG?raw=true)
-
+<img src="https://github.com/IamYejin/Graduation-Project/blob/main/wiki_img/Webpage%20home.PNG?raw=true" width="600px" height="300px"></img>
 
 ## Contents
 1. [Home](https://github.com/IamYejin/Graduation-Project/wiki/Home)
