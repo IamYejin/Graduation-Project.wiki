@@ -5,7 +5,7 @@
 ![Webpage](https://github.com/IamYejin/Graduation-Project/blob/main/wiki_img/Webpage%20home.PNG?raw=true)
 
 
-# Contents
+## Contents
 1. [Home](https://github.com/IamYejin/Graduation-Project/wiki/Home)
 1. [Overview](https://github.com/IamYejin/Graduation-Project/wiki/Overview)
 1. [API](https://github.com/IamYejin/Graduation-Project/wiki/API)
@@ -20,7 +20,7 @@
 
 
 
-# Members
+## Members
 * Lee Yejin
   > dpwls1220@gachon.ac.kr
 
