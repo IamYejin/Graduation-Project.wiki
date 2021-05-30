@@ -33,7 +33,7 @@
 
 
 # Library
-* **SLAM(simultaneous localization and mapping):** technique for estimating the robot's current location and mapping it.
+* **SLAM(Simultaneous Localization And Mapping):** technique for estimating the robot's current location and mapping it.
 
 * **RVIZ**
 * **Ros Bridge**
