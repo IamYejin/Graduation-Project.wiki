@@ -2,7 +2,7 @@
 **Navigation** is to move the robot from one location to the specified destination in a given environment. For this purpose, a map that contains geometry information of furniture, objects, and walls of the given environment is required. As described in the previous SLAM, the map was created with the distance information obtained by the sensor and the pose information of the robot itself. 
 
 ## Execution Step
-Before start SLAM, install the below packages.        
+Before start Navigation, install the below packages.        
 `$ sudo apt-get install ros-kinetic-navigation`           
 
 1. [Remote PC] Run roscore <br>
